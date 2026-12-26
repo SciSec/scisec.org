@@ -1,23 +1,27 @@
 <!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml">
-  <head>
-    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
-    <meta name="keywords" content="百度地图,百度地图API，百度地图自定义工具，百度地图所见即所得工具" />
-    <meta name="description" content="百度地图API自定义地图，帮助用户在可视化操作下生成百度地图" />
-    <title>百度地图API自定义地图</title>
-    <!--引用百度地图API-->
-    <script type="text/javascript" src="http://api.map.baidu.com/api?v=2.0&ak=4wbZNuaG8mG0cWQEfDzkHbMzur9eUUEZ"></script>
-  </head>
-  
-  <body>
-    <!--百度地图容器-->
-    <div style="width:700px;height:550px;border:#ccc solid 1px;font-size:12px" id="map"></div>
-    <p style="color:red;font-weight:600">地图生成工具基于百度地图JS api v2.0版本开发，使用请申请密匙。
-      <a href="http://developer.baidu.com/map/index.php?title=jspopular/guide/introduction" style="color:#2f83c7" target="_blank">了解如何申请密匙</a>
-      <a href="http://lbsyun.baidu.com/apiconsole/key?application=key" style="color:#2f83c7" target="_blank">申请密匙</a>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SciSec Venue Map (archived)</title>
+<meta name="description" content="地图生成工具基于百度地图JS api v2.0版本开发，使用请申请密匙。 了解如何申请密匙 申请密匙">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<div class="standalone-legacy" id="main-content">
+<h1>SciSec Venue Map (archived)</h1>
+
+    
+    <div  id="map" style="width:700px;height:550px;border:#ccc solid 1px"></div>
+    <p  class="label">地图生成工具基于百度地图JS api v2.0版本开发，使用请申请密匙。
+      <a href="http://developer.baidu.com/map/index.php?title=jspopular/guide/introduction"  target="_blank" rel="noopener">了解如何申请密匙</a>
+      <a href="http://lbsyun.baidu.com/apiconsole/key?application=key"  target="_blank" rel="noopener">申请密匙</a>
     </p>
-  </body>
-  <script type="text/javascript">
+  
+</div>
+<script type="text/javascript" src="http://api.map.baidu.com/api?v=2.0&ak=4wbZNuaG8mG0cWQEfDzkHbMzur9eUUEZ"></script>
+<script type="text/javascript">
     //创建和初始化地图函数：
     function initMap(){
       createMap();//创建地图
@@ -74,4 +78,14 @@
     var map;
       initMap();
   </script>
+<div class="sponsors">
+   	  <h2>Sponsors</h2>
+		<a href="http://www.njupt.edu.cn/" target="_blank" rel="noopener"> <img src="img/NJUPT.jpg" alt="NJUPT" loading="lazy" width="321" height="321"></a>
+		   <a href="https://www.springer.com/cn/computer-science/lncs" target="_blank" rel="noopener"> <img src="img/springer.png" alt="Springer LNCS" loading="lazy" width="937" height="265"></a>
+        <a href="https://www.easychair.org/" target="_blank" rel="noopener"> <img src="img/ec.png" alt="EasyChair" loading="lazy" width="136" height="136"></a>
+		<a href="https://link.springer.com/journal/10796" target="_blank" rel="noopener"> </a>
+		
+    
+</div>
+</body>
 </html>

@@ -1,26 +1,91 @@
-<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
-<HTML>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SciSec Notice (archived)</title>
+<meta name="description" content="x var xPos = 200; var yPos = 100; var step = 1; var delay = 30; var var Hoffset = 0; var Woffset = 0; var yon = 1; var xon = 1; var pause = true; var inter">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<div class="standalone-legacy" id="main-content">
+<h1>SciSec Notice (archived)</h1>
 
-<HEAD>
-    <TITLE> New Document </TITLE>
-    <META NAME="Generator" CONTENT="EditPlus">
-    <META NAME="Author" CONTENT="">
-    <META NAME="Keywords" CONTENT="">
-    <META NAME="Description" CONTENT="">
-</HEAD>
-
-<BODY>
-    <div id="img" style="position: absolute; visibility: visible; z-index: 999; left: 703px; top: 221px;"
-        onmouseover="clearInterval(interval)" onmouseout="interval = setInterval('changePos()', delay)" align="right">
-        <img border="0" src="Notice_Online.png"
+    <div id="img" 
+        onmouseover="clearInterval(interval)" onmouseout="interval = setInterval('changePos()', delay)" align="right" style="position:absolute;visibility:visible;z-index:999;left:703px;top:221px">
+        <img border="0" src="Notice_Online.PNG"
             onclick="javascript:location.href="COVID-19.html"
-            style="cursor:pointer;" width="50%">
-        <span style="CURSOR:hand;color:black"
-            onclick="clearInterval(interval);img.style.visibility='hidden'">x</span>
+             alt="Notice Online" width="630" height="251" style="cursor:pointer">
+        <span 
+            onclick="clearInterval(interval);img.style.visibility='hidden'" style="cursor:hand">x</span>
     </div>
 
 
     <script type="text/javascript">
+        var xPos = 200;
+        var yPos = 100;
+        var step = 1;
+        var delay = 30;
+        var
+        var Hoffset = 0;
+        var Woffset = 0;
+        var yon = 1;
+        var xon = 1;
+        var pause = true;
+        var interval;
+        img.style.top = yPos;
+
+        function changePos() {
+            Hoffset = img.offsetHeight;
+            Woffset = img.offsetWidth;
+            img.style.left = xPos + document.body.scrollLeft;
+            img.style.top = yPos + document.body.scrollTop;
+            if (yon) {
+                yPos = yPos + step;
+            }
+            else {
+                yPos = yPos - step;
+            }
+
+            if (yPos < 0) {
+                yon = 1;
+                yPos = 0;
+            }
+
+            if (yPos >= (height - Hoffset)) {
+                yon = 0;
+                yPos = (height - Hoffset);
+
+            }
+            if (xon) {
+                xPos = xPos + step;
+            }
+            else {
+                xPos = xPos - step;
+            }
+            
+            if (xPos < 0) {
+                xon = 1;
+                xPos = 0;
+            }
+
+            if (xPos >= (width - Woffset)) {
+                xon = 0;
+                xPos = (width - Woffset);
+            }
+        }
+
+        function start() {
+            img.style.visibility = "visible";
+            interval = setInterval('changePos()', delay);
+        }
+        start();
+    </script>
+
+
+</div>
+<script type="text/javascript">
         var xPos = 200;
         var yPos = 100;
         var step = 1;
@@ -82,7 +147,16 @@
         }
         start();
     </script>
-
-</BODY>
-
-</HTML>
+<div class="sponsors">
+   	  <h2>Sponsors</h2>
+		<a href="https://www.fudan.edu.cn/" target="_blank" rel="noopener"> <img src="img/FUDAN.jpg" alt="FUDAN" loading="lazy" width="539" height="538"></a>
+		<a href="https://www.springer.com/cn/computer-science/lncs" target="_blank" rel="noopener"> <img src="img/springer.png" alt="Springer LNCS" loading="lazy" width="200" height="200"></a>
+        	<a href="https://www.easychair.org/" target="_blank" rel="noopener"> <img src="img/ec.png" alt="EasyChair" loading="lazy" width="136" height="136"></a>
+	    	<a href="https://www.igi-global.com/journal/international-journal-digital-crime-forensics/1112" target="_blank" rel="noopener"> <img src="img/IJDCF.JPG" alt="IJDCF Journal" loading="lazy" width="382" height="544"></a>
+	    	<a href="http://www.iie.ac.cn/" target="_blank" rel="noopener"> <img src="img/iie.png" alt="IIE, Chinese Academy of Sciences" loading="lazy" width="340" height="265"></a>
+    <br />
+    <br />
+    
+</div>
+</body>
+</html>
