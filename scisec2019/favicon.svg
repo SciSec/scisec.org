@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="SciSec">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b2545"/><stop offset="1" stop-color="#0e7490"/></linearGradient></defs>
+<rect width="64" height="64" rx="14" fill="url(#g)"/>
+<path d="M32 7 L53 14 V31 C53 44.5 44 54 32 58 C20 54 11 44.5 11 31 V14 Z" fill="#ffffff"/>
+<path d="M40 21 C37 18 28 18 25 22 C22 26 25 29 32 31 C39 33 42 36 39 41 C36 45 27 45 24 42" fill="none" stroke="#0b2545" stroke-width="5.2" stroke-linecap="round"/>
+<circle cx="40" cy="21" r="2.8" fill="#0891b2"/><circle cx="24" cy="42" r="2.8" fill="#0891b2"/>
+</svg>
